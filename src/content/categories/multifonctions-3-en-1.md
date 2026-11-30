@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Postes combinés 3-en-1 TIG MMA Plasma"
-titre_seo: "Meilleurs Postes combinés 3-en-1 TIG MMA Plasma : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Postes combinés 3-en-1 TIG MMA Plasma"
+titre_seo: "Comparatif Postes combinés 3-en-1 TIG MMA Plasma : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Postes combinés 3-en-1 TIG MMA Plasma. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Un poste combiné 3-en-1 permet-il de souder l'aluminium en mode TIG ?"

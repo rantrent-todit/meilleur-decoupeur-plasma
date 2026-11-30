@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma à arc pilote sans HF"
-titre_seo: "Meilleurs Découpeurs plasma à arc pilote sans HF : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma à arc pilote sans HF"
+titre_seo: "Comparatif Découpeurs plasma à arc pilote sans HF : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma à arc pilote sans HF. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "En quoi consiste l'allumage par contact pneumatique (Blowback) sans haute fréquence ?"

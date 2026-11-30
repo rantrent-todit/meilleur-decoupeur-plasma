@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma avec compresseur intégré"
-titre_seo: "Meilleurs Découpeurs plasma avec compresseur intégré : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma avec compresseur intégré"
+titre_seo: "Comparatif Découpeurs plasma avec compresseur intégré : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma avec compresseur intégré. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence réelle de capacité de coupe entre le compresseur intégré et un compresseur d'atelier ?"

@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma portables et légers"
-titre_seo: "Meilleurs Découpeurs plasma portables et légers : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma portables et légers"
+titre_seo: "Comparatif Découpeurs plasma portables et légers : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma portables et légers. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence fondamentale entre un amorçage HF et un amorçage par arc pilote sans HF sur un poste nomade ?"

@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma inverter 230V"
-titre_seo: "Meilleurs Découpeurs plasma inverter 230V : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma inverter 230V"
+titre_seo: "Comparatif Découpeurs plasma inverter 230V : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma inverter 230V. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence concrète entre amorçage Haute Fréquence (HF) et amorçage par contact mécanique (Blowback) ?"

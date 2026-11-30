@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma pour bricolage"
-titre_seo: "Meilleurs Découpeurs plasma pour bricolage : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma pour bricolage"
+titre_seo: "Comparatif Découpeurs plasma pour bricolage : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma pour bricolage. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle alimentation électrique prévoir pour un découpeur plasma d'atelier domestique ?"

@@ -1,6 +1,6 @@
 ---
-titre_h1: "Comparatif des Meilleurs Découpeurs plasma professionnels"
-titre_seo: "Meilleurs Découpeurs plasma professionnels : Comparatif, Tests & Guide"
+titre_h1: "Comparatif : Découpeurs plasma professionnels"
+titre_seo: "Comparatif Découpeurs plasma professionnels : Comparatif, Tests & Guide"
 description_seo: "Découvrez notre comparatif complet et sélection pour Découpeurs plasma professionnels. Analyse technique, critères clés et conseils d'experts pour bien choisir."
 faq:
   - q: "Quelle est la différence fondamentale entre la capacité de coupe recommandée et la capacité de séparation ?"
